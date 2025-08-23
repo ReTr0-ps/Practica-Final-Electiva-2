@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hola Mundo CI/CD (Node.js + Docker + GitHub Actions)
 
 Repositorio de práctica **DevOps CI/CD**. Incluye:
@@ -130,3 +131,6 @@ curl http://<PROD_SSH_HOST>    # debería responder 'Hola Mundo'
 - Monitoreo/logs: healthchecks, métricas y rotación de logs.
 
 ¡Listo! 🎉
+=======
+# Practica-Final-Electiva-2
+>>>>>>> c5a19f796f32dc27f8471d1512e5faa9bfcfe5eb
