@@ -1,0 +1,16 @@
+# Dependencias
+node_modules
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# SO / editor
+.DS_Store
+*.swp
+
+# Entornos
+.env
+
+# Coverage
+coverage
